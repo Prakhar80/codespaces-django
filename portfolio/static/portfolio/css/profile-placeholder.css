@@ -1,0 +1,44 @@
+/* CSS for neon blue profile image placeholder */
+.profile-placeholder {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #070712, #0f0f1a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    position: relative;
+    overflow: hidden;
+    border: 3px solid #00d9ff;
+    box-shadow: 0 0 30px rgba(0, 217, 255, 0.5);
+}
+
+.profile-placeholder::before {
+    content: '';
+    position: absolute;
+    width: 150%;
+    height: 150%;
+    background: linear-gradient(
+        rgba(0, 217, 255, 0.2),
+        rgba(140, 30, 255, 0.2)
+    );
+    animation: rotate 8s linear infinite;
+}
+
+.profile-placeholder::after {
+    content: 'R';
+    font-size: 120px;
+    font-weight: bold;
+    color: #00d9ff;
+    text-shadow: 0 0 20px rgba(0, 217, 255, 0.8);
+    z-index: 2;
+}
+
+@keyframes rotate {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}

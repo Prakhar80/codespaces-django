@@ -1,0 +1,398 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="{% static 'portfolio/css/styles.css' %}">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Space+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="#home">Ravi</a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="burger">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Hi, I'm <span class="highlight">Ravi</span></h1>
+                <h2 class="hero-subtitle">Software Developer & Data Scientist</h2>
+                <p class="hero-description">Transforming ideas into powerful digital solutions with code and data</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">View My Work</a>
+                    <a href="#contact" class="btn secondary-btn">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-outline"></div>
+                <img src="{% static 'portfolio/img/profile.svg' %}" alt="Ravi" />
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="section-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I am a versatile Software Developer and Data Scientist with extensive experience in Python programming, machine learning, and web development. My journey in tech has equipped me with a unique blend of skills that enable me to build innovative solutions that drive business growth.</p>
+                    <p>With a strong foundation in both software engineering and data science, I excel at transforming complex data into actionable insights and developing robust applications that solve real-world problems.</p>
+                    <p>I thrive in collaborative environments where I can leverage my technical expertise alongside my communication skills to deliver projects that exceed expectations.</p>
+                </div>
+                <div class="about-details">
+                    <div class="detail-item">
+                        <span class="detail-icon"><i class="fas fa-code"></i></span>
+                        <div class="detail-info">
+                            <h3>Software Development</h3>
+                            <p>Building scalable applications with Python, Django, and modern web technologies</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-icon"><i class="fas fa-chart-line"></i></span>
+                        <div class="detail-info">
+                            <h3>Data Science</h3>
+                            <p>Extracting meaningful insights from complex datasets using advanced analytics</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-icon"><i class="fas fa-brain"></i></span>
+                        <div class="detail-info">
+                            <h3>Machine Learning</h3>
+                            <p>Developing predictive models and AI solutions to solve complex problems</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-icon"><i class="fas fa-database"></i></span>
+                        <div class="detail-info">
+                            <h3>Database Management</h3>
+                            <p>Designing and optimizing database systems for performance and reliability</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="section-header">
+                <h2 class="section-title">Skills</h2>
+                <div class="section-underline"></div>
+            </div>
+            <div class="skills-content">
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <h3 class="skill-name">Python</h3>
+                            <span class="skill-percentage">95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <h3 class="skill-name">Django</h3>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <h3 class="skill-name">Machine Learning</h3>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <h3 class="skill-name">Data Analysis</h3>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <h3 class="skill-name">SQL & Databases</h3>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <h3 class="skill-name">JavaScript</h3>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <h3 class="skill-name">TensorFlow/PyTorch</h3>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <h3 class="skill-name">Docker & Kubernetes</h3>
+                            <span class="skill-percentage">75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="section-header">
+                <h2 class="section-title">Projects</h2>
+                <div class="section-underline"></div>
+            </div>
+            <div class="projects-content">
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image" style="background-image: url('{% static 'portfolio/img/project.svg' %}')"></div>
+                        <div class="project-details">
+                            <h3 class="project-title">Predictive Analytics Platform</h3>
+                            <p class="project-tech">Python, TensorFlow, Django, React</p>
+                            <p class="project-description">Developed a comprehensive analytics platform that leverages machine learning to predict market trends and customer behavior for e-commerce businesses.</p>
+                            <a href="#" class="project-link">View Project <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image" style="background-image: url('{% static 'portfolio/img/project.svg' %}')"></div>
+                        <div class="project-details">
+                            <h3 class="project-title">Automated Data Pipeline</h3>
+                            <p class="project-tech">Python, Airflow, AWS, Docker</p>
+                            <p class="project-description">Built an end-to-end data pipeline that automates the collection, processing, and visualization of large-scale datasets for business intelligence.</p>
+                            <a href="#" class="project-link">View Project <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image" style="background-image: url('{% static 'portfolio/img/project.svg' %}')"></div>
+                        <div class="project-details">
+                            <h3 class="project-title">Portfolio Website</h3>
+                            <p class="project-tech">Django, HTML/CSS, JavaScript</p>
+                            <p class="project-description">Designed and developed this professional portfolio website with a neon dark theme using Django framework and modern web technologies.</p>
+                            <a href="#" class="project-link">View Project <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience section">
+            <div class="section-header">
+                <h2 class="section-title">Experience</h2>
+                <div class="section-underline"></div>
+            </div>
+            <div class="experience-content">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">
+                            <span>Jan 2023 - Present</span>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>Senior Software Developer</h3>
+                            <h4>TechInnovate Solutions</h4>
+                            <p>• Architected and developed scalable Python applications using Django and FastAPI<br>
+                            • Implemented CI/CD pipelines with GitHub Actions and Docker<br>
+                            • Led a team of 5 developers on multiple client projects<br>
+                            • Optimized database performance resulting in 40% faster query response times</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">
+                            <span>Jun 2020 - Dec 2022</span>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>Data Scientist</h3>
+                            <h4>DataInsight Analytics</h4>
+                            <p>• Developed machine learning models to predict customer behavior<br>
+                            • Created data visualization dashboards using Plotly and Dash<br>
+                            • Collaborated with cross-functional teams to implement data-driven solutions<br>
+                            • Automated data processing workflows that saved 20+ hours per week</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">
+                            <span>Mar 2018 - May 2020</span>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>Python Developer</h3>
+                            <h4>Web Solutions Inc.</h4>
+                            <p>• Built RESTful APIs using Django REST Framework<br>
+                            • Implemented database schema designs and optimizations<br>
+                            • Integrated third-party services and payment gateways<br>
+                            • Participated in agile development processes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education section">
+            <div class="section-header">
+                <h2 class="section-title">Education</h2>
+                <div class="section-underline"></div>
+            </div>
+            <div class="education-content">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">
+                            <span>2018 - 2020</span>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>Master's in Computer Science</h3>
+                            <h4>Technical University</h4>
+                            <p>Specialization in Machine Learning and Artificial Intelligence</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">
+                            <span>2014 - 2018</span>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>Bachelor's in Computer Engineering</h3>
+                            <h4>Engineering Institute</h4>
+                            <p>Graduated with honors. Focused on software development and data structures.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="section-header">
+                <h2 class="section-title">Contact Me</h2>
+                <div class="section-underline"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <p>ravi@example.com</p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-phone"></i>
+                        <h3>Phone</h3>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fab fa-linkedin"></i>
+                        <h3>LinkedIn</h3>
+                        <p><a href="#" target="_blank">LinkedIn Profile</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fab fa-github"></i>
+                        <h3>GitHub</h3>
+                        <p><a href="#" target="_blank">GitHub Profile</a></p>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn primary-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Section -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#home">Ravi</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                </div>
+                <div class="footer-nav">
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Ravi. All Rights Reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="scroll-top-btn">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="{% static 'portfolio/js/main.js' %}"></script>
+</body>
+</html>
